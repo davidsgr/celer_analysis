@@ -19,7 +19,7 @@ DRY_RUN = "--dry-run" in sys.argv
 
 seeds = [12345, 23456, 34567, 45678, 56789, 67890, 78901, 89012, 90123, 1234]
 
-base_install_path = "/scratch/gqe/install/add_rng_advance_kernel-b04f067/"
+base_install_path = "/scratch/gqe/install/develop-0ac2b625/"
 
 def run_problem(mode, reseed, rng):
     assert mode == "cpu" or mode == "gpu"
