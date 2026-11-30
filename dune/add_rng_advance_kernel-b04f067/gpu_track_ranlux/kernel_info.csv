@@ -1,0 +1,6 @@
+kernel,num_regs,occupancy,local_mem
+rng-reseed,104,0.25,0
+primary-generate,80,0.375,544
+pre-step,64,0.5,8
+discrete-select,64,0.5,8
+rayleigh,110,0.25,64
